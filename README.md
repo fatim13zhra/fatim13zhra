@@ -9,10 +9,10 @@ HOW TO USE
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9BD6&center=true&vCenter=true&width=700&lines=M.Sc.+Computer+Science+Engineering+%C2%B7+BME+Budapest;Deep+Learning+%C2%B7+Signal+Processing+%C2%B7+Computer+Vision;Diffusion+models+for+brain-to-speech+synthesis)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A371F7&center=true&vCenter=true&width=700&lines=M.Sc.+Computer+Science+Engineering+%C2%B7+BME+Budapest;Deep+Learning+%C2%B7+Signal+Processing+%C2%B7+Computer+Vision;Diffusion+models+for+brain-to-speech+synthesis)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akaaboune-fatima-ezzahra)
-[![TDK](https://img.shields.io/badge/TDK%20Award-2025-008cff?style=for-the-badge&logo=googlescholar&logoColor=white)](https://tdk.bme.hu/users/Akaaboune-Fatima-Ezzahra)
+[![TDK](https://img.shields.io/badge/TDK%20Award-2025-8250df?style=for-the-badge&logo=googlescholar&logoColor=white)](https://tdk.bme.hu/users/Akaaboune-Fatima-Ezzahra)
 <!-- [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL) -->
 
 </div>
@@ -107,5 +107,3 @@ I'm a **Computer Science Engineer** (M.Sc., Budapest University of Technology an
 ⭐ *If you like one of my projects, a star means a lot!* ⭐
 
 </div>
-
-<img src="footer.svg" width="100%" alt="footer"/>
