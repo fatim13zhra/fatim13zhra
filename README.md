@@ -25,8 +25,7 @@ I'm a **Computer Science Engineer** (M.Sc., Budapest University of Technology an
 
 - 🧠 **Thesis:** *Diffusion-Based Generative Models for Reconstructing Natural Speech* (Best Thesis Award nominee, TDK Award winner)
 - 🔬 **Research:** real-time EMG gesture recognition and explainable AI at HUN-REN Research Centre for Natural Sciences
-- 🌍 Based in **Budapest, Hungary** · from Meknes, Morocco
-- 🗣️ Arabic (native) · English · French (fluent) · Korean (basic)
+- 🗣️ Arabic · English · French 
 
 ---
 
