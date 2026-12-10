@@ -5,7 +5,7 @@ HOW TO USE
 3. Delete these comments. Optional: uncomment the email badge if you want a public contact address.
 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Fatima%20Ezzahra%20Akaaboune&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Software%20%26%20Machine%20Learning%20Engineer&descSize=20&descAlignY=60" width="100%" alt="banner"/>
+<img src="banner.svg" width="100%" alt="Fatima Ezzahra Akaaboune, Software and Machine Learning Engineer"/>
 
 <div align="center">
 
@@ -94,8 +94,9 @@ I'm a **Computer Science Engineer** (M.Sc., Budapest University of Technology an
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fatim13zhra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatim13zhra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027" alt="top languages"/>
+[![Followers](https://img.shields.io/github/followers/fatim13zhra?style=for-the-badge&logo=github&color=203a43)](https://github.com/fatim13zhra?tab=followers)
+[![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffatim13zhra&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&color=2c5364)](https://github.com/fatim13zhra?tab=repositories)
+[![Profile views](https://img.shields.io/badge/Python-ML%20%26%20Deep%20Learning-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/fatim13zhra?tab=repositories)
 
 </div>
 
@@ -107,4 +108,4 @@ I'm a **Computer Science Engineer** (M.Sc., Budapest University of Technology an
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,50:203a43,100:0f2027&section=footer" width="100%" alt="footer"/>
+<img src="footer.svg" width="100%" alt="footer"/>
